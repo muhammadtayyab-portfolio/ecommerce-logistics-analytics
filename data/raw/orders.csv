@@ -1,0 +1,413 @@
+order_id,customer_name,category,amount_aed,order_date,payment_status,region
+ORD1397,Daniel Cook,Groceries,498.17,06-21-2026,Pending,Fujairah
+ORD1155,Matthew Clark,Sports,2377.95,02/02/2026,Failed,Dubai
+ORD1073,Amanda Wolf,Sports,2417.88,05-11-2026,Pending,Fujairah
+ORD1377,Jose Ibarra,Beauty,954.53,01-30-2026,Paid,Ras Al Khaimah
+ORD1247,Jacob Fischer,Fashion,554.61,05/06/2026,Paid,Sharjah
+ORD1170,Brenda Lewis,Fashion,2054.96,04-16-2026,Failed,Fujairah
+ORD1321,Dr. Jennifer Ross DVM,Sports,1601.03,01-30-2026,Paid,Dubai
+ORD1049,Curtis Baker,Electronics,2300.08,05-28-2026,Paid,Abu Dhabi
+ORD1245,Ryan Berger,Electronics,405.84,02-07-2026,Paid,Sharjah
+ORD1260,Stephen Lucas,Groceries,2041.29,08/06/2026,Paid,Abu Dhabi
+ORD1107,Christine Cooper,Beauty,1614.02,2026-03-16,Paid,Sharjah
+ORD1218,Lauren Wells DDS,Groceries,27.03,2026-04-26,Failed,Sharjah
+ORD1283,Tiffany Carter,Home & Kitchen,113.61,2026-04-19,Failed,Ajman
+ORD1346,Holly Houston,Sports,1922.06,2026-03-15,Pending,Fujairah
+ORD1299,Stanley Hayden,Fashion,295.74,2026-04-15,Paid,Abu Dhabi
+ORD1317,Mary Hall,Fashion,2487.84,28/01/2026,Paid,Dubai
+ORD1328,Daniel Cline,Sports,552.13,12/02/2026,Paid,Dubai
+ORD1116,Gavin Boyd,Home & Kitchen,2354.85,04-20-2026,,Abu Dhabi
+ORD1040,Karla Howard,Electronics,170.32,2026-05-19,Paid,Abu Dhabi
+ORD1050,Michelle Adams,Groceries,189.93,11/03/2026,Paid,Ras Al Khaimah
+ORD1263,Laura Williams,Fashion,1614.62,03-08-2026,Paid,Abu Dhabi
+ORD1306,Lisa Ortiz,Fashion,60.28,2026-02-05,,Fujairah
+ORD1313,Chelsey White,Sports,-999,02/03/2026,Paid,Dubai
+ORD1203,Donna Blanchard,Beauty,54.52,25/04/2026,,Fujairah
+ORD1089,Patricia George,Beauty,2127.35,05-25-2026,Failed,Abu Dhabi
+ORD1124,Amy Sharp,Sports,1881.18,15/06/2026,Paid,Dubai
+ORD1342,Kimberly Harrison,Home & Kitchen,700.64,04-29-2026,Paid,Ras Al Khaimah
+ORD1301,Michael Woods,Home & Kitchen,-999,06-18-2026,Paid,Fujairah
+ORD1254,Amanda Greene,Sports,1447.88,02-28-2026,Pending,Sharjah
+ORD1337,Jennifer Evans,Sports,1613.0,04-10-2026,Paid,Abu Dhabi
+ORD1189,Jeremy Romero,Home & Kitchen,203.18,21/04/2026,,Ajman
+ORD1325,Alan Jones,Beauty,1443.33,26/06/2026,,Sharjah
+ORD1323,Eric Price,Fashion,605.27,24/03/2026,Failed,Dubai
+ORD1268,Jason Lewis,Sports,1135.34,2026-05-14,Paid,Ras Al Khaimah
+ORD1318,Hannah Larsen DDS,Beauty,833.24,06-07-2026,,Ajman
+ORD1166,Gloria Oliver,Groceries,1164.39,29/03/2026,,Sharjah
+ORD1349,John Wilson,Fashion,1050.74,03-08-2026,Paid,Sharjah
+ORD1358,Latoya Sharp,Beauty,1350.99,2026-01-28,Paid,Fujairah
+ORD1108,Cynthia Duarte,Fashion,960.18,11/05/2026,Pending,Sharjah
+ORD1396,Joel Hanna,Groceries,1367.39,05-12-2026,Pending,Sharjah
+ORD1213,Ricardo Alexander,Fashion,1370.28,2026-03-28,Pending,Sharjah
+ORD1223,Eric Davis,Electronics,1269.52,04-09-2026,,Ras Al Khaimah
+ORD1273,Paul Stanley,Sports,1502.76,05/05/2026,Paid,Sharjah
+ORD1227,Sarah Holland,Beauty,1471.7,06-26-2026,Failed,Sharjah
+ORD1090,Sydney Johnson,Beauty,1801.5,2026-01-30,Paid,Fujairah
+ORD1139,Randy Carlson,Beauty,477.22,2026-03-07,Paid,Ajman
+ORD1284,Brendan Valdez,Sports,402.55,03-07-2026,Paid,Fujairah
+ORD1361,Robert Miller,Home & Kitchen,1136.88,05-06-2026,Failed,Dubai
+ORD1100,Christine Mcdonald,Beauty,1030.85,2026-04-16,Paid,Ajman
+ORD1219,Joshua Ho,Electronics,2000.31,2026-02-22,Paid,Sharjah
+ORD1182,Maria Martinez,Sports,1096.25,04-30-2026,Paid,Ajman
+ORD1367,Katelyn Cordova,Beauty,1278.14,02-04-2026,Failed,Sharjah
+ORD1127,Brent Thomas,Groceries,1301.24,06-21-2026,Pending,Ajman
+ORD1180,David Diaz,Beauty,1574.46,06-05-2026,Paid,Ras Al Khaimah
+ORD1075,Juan Jones,Electronics,1459.86,2026-04-22,Failed,Ajman
+ORD1336,Justin Ramos,Home & Kitchen,1038.77,2026-02-28,Paid,Sharjah
+ORD1388,William Wade,Beauty,268.49,2026-03-26,,Abu Dhabi
+ORD1071,Angel Dyer,Beauty,2149.31,05/03/2026,Paid,Abu Dhabi
+ORD1386,David Jordan,Sports,693.62,02-13-2026,Paid,Abu Dhabi
+ORD1026,Heather Williamson,Home & Kitchen,1357.66,2026-06-12,Failed,Sharjah
+ORD1248,Rebekah Mason,Home & Kitchen,1701.98,03-18-2026,Paid,Dubai
+ORD1183,Anna Davis,Electronics,432.58,2026-04-14,Paid,Dubai
+ORD1156,Julie Jimenez,Home & Kitchen,1912.51,04-22-2026,Pending,Sharjah
+ORD1132,Christopher Fowler,Groceries,1145.29,2026-01-30,,Abu Dhabi
+ORD1086,Erika Terry,Sports,1653.95,05-02-2026,Failed,Sharjah
+ORD1239,Christopher Silva,Electronics,1541.66,04-23-2026,,Fujairah
+ORD1102,Aaron Macias,Fashion,1202.91,15/03/2026,Pending,Ras Al Khaimah
+ORD1199,Christy Ruiz,Fashion,347.76,03-20-2026,Failed,Sharjah
+ORD1048,Jeremy Gentry,Electronics,171.17,05-07-2026,Pending,Ras Al Khaimah
+ORD1064,Angel Miranda,Electronics,1388.17,2026-01-28,Paid,Fujairah
+ORD1027,Matthew Butler,Fashion,1231.74,15/03/2026,Paid,Dubai
+ORD1285,Cheryl Young,Sports,1105.43,05-05-2026,Paid,Ajman
+ORD1376,Eric Gray,Fashion,362.44,03-18-2026,Pending,Ras Al Khaimah
+ORD1267,Samantha Baker,Home & Kitchen,1493.32,05-10-2026,,Dubai
+ORD1378,Cody Davis,Sports,898.63,03-19-2026,,Fujairah
+ORD1329,John Hill,Groceries,356.61,02-15-2026,Pending,Dubai
+ORD1320,Shelby Aguirre,Sports,1544.83,2026-03-12,Paid,Fujairah
+ORD1000,Sara Davis,Fashion,-999,2026-06-15,Paid,Abu Dhabi
+ORD1006,Sierra Castillo,Home & Kitchen,259.86,19/03/2026,Paid,Fujairah
+ORD1009,Lauren Jordan,Fashion,192.5,2026-04-22,Paid,Dubai
+ORD1004,Shelia Thomas,Electronics,1134.04,2026-03-24,,Ajman
+ORD1331,Vanessa Lopez,Fashion,181.05,2026-02-01,,Fujairah
+ORD1007,James Lopez,Beauty,1159.37,2026-05-02,Failed,Sharjah
+ORD1095,Daniel Long,Beauty,1078.32,2026-06-07,,Ajman
+ORD1148,Natalie Smith MD,Fashion,196.53,04-07-2026,Failed,Fujairah
+ORD1350,Dana Wallace,Fashion,2156.48,05/06/2026,Paid,Sharjah
+ORD1093,Deanna Taylor,Groceries,2295.33,04/03/2026,,Ras Al Khaimah
+ORD1303,Rebecca Richardson,Electronics,1053.09,06-17-2026,Paid,Dubai
+ORD1330,Sharon Russell,Fashion,2030.07,06-05-2026,Paid,Fujairah
+ORD1140,Rachel Powell,Sports,1239.53,2026-01-28,Paid,Abu Dhabi
+ORD1045,Kim Hale,Beauty,25.35,21/04/2026,Pending,Fujairah
+ORD1021,Ashley Blevins,Home & Kitchen,2490.38,2026-05-11,,Fujairah
+ORD1058,Justin Delacruz,Home & Kitchen,1331.77,19/02/2026,,Dubai
+ORD1098,Cody Simmons,Home & Kitchen,693.85,2026-03-09,Paid,Abu Dhabi
+ORD1251,Michael Collins,Groceries,39.17,2026-06-25,Pending,Ras Al Khaimah
+ORD1145,Phyllis Ross,Groceries,543.34,2026-03-02,Paid,Ras Al Khaimah
+ORD1175,Amanda Baxter,Electronics,2452.43,2026-04-03,Failed,Ras Al Khaimah
+ORD1162,Jeffrey Sanders,Beauty,485.2,06-08-2026,Pending,Dubai
+ORD1161,Michael Lindsey,Home & Kitchen,-999,06/02/2026,Pending,Dubai
+ORD1312,David May,Sports,-999,2026-06-04,Paid,Sharjah
+ORD1043,Olivia Barajas,Electronics,2498.22,2026-03-10,Paid,Ajman
+ORD1087,Christine Lynch,Groceries,251.6,05-13-2026,Paid,Abu Dhabi
+ORD1083,James Cooper,Home & Kitchen,1546.48,2026-05-05,Paid,Sharjah
+ORD1190,Thomas Gonzalez,Fashion,1731.98,2026-04-02,Pending,Ajman
+ORD1063,Kristi Hunter,Fashion,1932.38,2026-03-09,,Ajman
+ORD1387,Emily Wilson,Groceries,145.9,03-03-2026,Paid,Dubai
+ORD1186,Joseph Gallegos,Groceries,2179.68,05/02/2026,Failed,Abu Dhabi
+ORD1259,Melissa Thompson,Fashion,302.79,24/05/2026,,Fujairah
+ORD1391,Teresa Porter,Sports,166.72,05-11-2026,Paid,Ras Al Khaimah
+ORD1326,Hannah Bright,Sports,639.04,2026-06-24,Pending,Ras Al Khaimah
+ORD1042,Theresa Arnold,Home & Kitchen,2188.73,2026-03-18,Paid,Fujairah
+ORD1335,Charles Russo,Sports,183.06,05-16-2026,Pending,Ras Al Khaimah
+ORD1019,Samantha Mckinney,Electronics,1243.92,2026-04-16,,Abu Dhabi
+ORD1316,Daniel Kelley,Beauty,681.47,2026-05-16,Pending,Ras Al Khaimah
+ORD1158,Benjamin Lawrence,Sports,882.94,2026-03-18,Paid,Sharjah
+ORD1324,Philip Parsons,Fashion,1520.64,02/05/2026,Pending,Dubai
+ORD1311,Keith Bailey,Fashion,2216.76,03-18-2026,Pending,Ras Al Khaimah
+ORD1246,Gina Jenkins,Home & Kitchen,1118.92,04/02/2026,Pending,Sharjah
+ORD1231,Katrina Smith,Sports,255.81,09/03/2026,Paid,Abu Dhabi
+ORD1033,David Townsend,Electronics,1139.69,15/04/2026,Paid,Ras Al Khaimah
+ORD1002,Michael Grant,Groceries,98.82,05-28-2026,Failed,Dubai
+ORD1211,Christina Gutierrez,Electronics,1032.13,04-17-2026,Paid,Abu Dhabi
+ORD1129,Brian Carter,Fashion,-999,2026-05-01,Pending,Fujairah
+ORD1333,Derrick Dodson,Groceries,2463.13,09/02/2026,Paid,Sharjah
+ORD1110,Amanda Baird,Fashion,1877.58,2026-06-08,,Dubai
+ORD1144,David Williams,Sports,1560.15,2026-03-20,Paid,Fujairah
+ORD1263,Laura Williams,Fashion,1614.62,03-08-2026,Paid,Abu Dhabi
+ORD1242,Sandra Brooks,Electronics,371.85,2026-03-20,,Ras Al Khaimah
+ORD1080,Anna Malone,Electronics,1565.43,02-05-2026,Paid,Ras Al Khaimah
+ORD1174,Justin Murray,Beauty,1192.98,27/01/2026,,Fujairah
+ORD1149,Pamela Hernandez,Electronics,2013.69,02-26-2026,Paid,Fujairah
+ORD1206,Shannon Branch,Beauty,1626.18,01-29-2026,Paid,Fujairah
+ORD1395,Patrick Shepard,Fashion,1514.9,16/05/2026,Pending,Fujairah
+ORD1025,Tracy Gregory,Groceries,2107.34,2026-03-10,Paid,Abu Dhabi
+ORD1355,Terri Allen,Electronics,2200.11,03/05/2026,Failed,Ajman
+ORD1127,Brent Thomas,Groceries,1301.24,06-21-2026,Pending,Ajman
+ORD1131,David Chaney,Home & Kitchen,872.52,02/04/2026,Paid,Fujairah
+ORD1304,Lee Johnson,Home & Kitchen,2384.44,04-28-2026,Paid,Ajman
+ORD1066,Mr. Craig Perez,Fashion,-999,2026-06-19,Paid,Abu Dhabi
+ORD1373,Michael Bradley,Groceries,1439.97,2026-05-15,Pending,Sharjah
+ORD1291,Joseph Jones,Fashion,2117.81,2026-01-26,Paid,Sharjah
+ORD1094,Robert Davis,Beauty,2469.97,05-06-2026,,Ras Al Khaimah
+ORD1255,Shannon Blanchard,Fashion,-999,2026-02-19,Failed,Ajman
+ORD1290,Mark Davis,Fashion,149.41,04-19-2026,Paid,Fujairah
+ORD1072,James King,Beauty,572.85,13/05/2026,Paid,Dubai
+ORD1243,Brandy Davis,Fashion,553.53,2026-05-18,Paid,Sharjah
+ORD1279,Tina Best,Electronics,2492.97,05-16-2026,,Ajman
+ORD1300,Linda Martinez,Beauty,1061.17,2026-05-24,Paid,Ajman
+ORD1101,Christopher White,Sports,985.9,2026-06-19,Failed,Ajman
+ORD1179,Rebecca Peterson,Sports,219.18,06-22-2026,Pending,Sharjah
+ORD1297,Joseph Williams,Electronics,1183.39,2026-02-18,Paid,Abu Dhabi
+ORD1384,David Jackson,Beauty,2389.18,03-07-2026,Paid,Fujairah
+ORD1371,Angela Gonzalez,Groceries,1809.07,04-22-2026,,Fujairah
+ORD1163,Alexander Anderson,Fashion,524.82,19/02/2026,,Ajman
+ORD1054,Ashley Barber,Electronics,1153.92,2026-03-04,Pending,Ras Al Khaimah
+ORD1003,Laurie Hamilton,Sports,1411.89,02-06-2026,Pending,Abu Dhabi
+ORD1332,Sarah Long,Fashion,2319.76,05-24-2026,Paid,Dubai
+ORD1085,David Valdez PhD,Home & Kitchen,1115.63,30/04/2026,,Abu Dhabi
+ORD1053,Gary Kelly,Groceries,799.18,04-14-2026,,Sharjah
+ORD1122,Regina Taylor,Sports,1941.11,01-26-2026,Paid,Sharjah
+ORD1253,Jessica Castillo,Electronics,-999,29/05/2026,Paid,Sharjah
+ORD1220,William Rodriguez,Fashion,1979.16,2026-05-07,Paid,Sharjah
+ORD1150,John Webb,Groceries,389.49,2026-05-17,Paid,Abu Dhabi
+ORD1210,Bradley Jackson,Sports,1821.97,2026-05-26,Pending,Ras Al Khaimah
+ORD1018,Gregory Flowers,Fashion,1082.52,2026-04-11,Paid,Ras Al Khaimah
+ORD1010,Emily Sanchez,Fashion,962.71,2026-02-22,Paid,Sharjah
+ORD1343,Diane Bell,Home & Kitchen,1609.65,2026-04-08,Paid,Fujairah
+ORD1342,Kimberly Harrison,Home & Kitchen,700.64,04-29-2026,Paid,Ras Al Khaimah
+ORD1200,Colin Schmidt,Beauty,2079.57,19/02/2026,,Sharjah
+ORD1294,Larry Perkins,Electronics,947.42,09/05/2026,Paid,Dubai
+ORD1013,Caitlyn Freeman,Sports,689.47,03-22-2026,Paid,Fujairah
+ORD1048,Jeremy Gentry,Electronics,171.17,05-07-2026,Pending,Ras Al Khaimah
+ORD1282,Lance Hardin,Home & Kitchen,753.56,02-16-2026,,Ras Al Khaimah
+ORD1315,David Nguyen,Sports,860.81,05/04/2026,Paid,Ras Al Khaimah
+ORD1094,Robert Davis,Beauty,2469.97,05-06-2026,,Ras Al Khaimah
+ORD1115,Ryan Franklin,Home & Kitchen,1455.14,03-29-2026,Pending,Ajman
+ORD1020,Stephen Donaldson,Electronics,1984.36,15/04/2026,Pending,Ras Al Khaimah
+ORD1165,Maria Curtis,Beauty,-999,2026-05-29,Paid,Dubai
+ORD1344,Amy Sosa,Fashion,1568.71,02-12-2026,Paid,Dubai
+ORD1052,Diane Gay,Fashion,1467.51,2026-03-07,,Fujairah
+ORD1287,Joshua Stokes,Beauty,787.48,2026-05-08,Paid,Fujairah
+ORD1062,Olivia Reynolds,Fashion,248.9,2026-03-08,Paid,Sharjah
+ORD1099,Steven Salazar,Sports,593.53,2026-06-09,Paid,Ajman
+ORD1264,Natalie Gordon MD,Sports,1110.61,02/06/2026,Paid,Ras Al Khaimah
+ORD1135,Derek Chambers,Fashion,2451.67,2026-03-24,Paid,Abu Dhabi
+ORD1302,Matthew Gallagher,Home & Kitchen,376.07,06/03/2026,Paid,Ras Al Khaimah
+ORD1204,Caitlin Walter,Sports,1687.41,29/05/2026,Paid,Fujairah
+ORD1393,Jacqueline Williamson,Beauty,-999,09/04/2026,Paid,Fujairah
+ORD1143,Maurice Payne,Home & Kitchen,1137.28,05/03/2026,Paid,Ras Al Khaimah
+ORD1249,Sandra Nelson,Electronics,566.89,2026-06-01,Paid,Sharjah
+ORD1118,Calvin Adkins,Beauty,1960.94,02-26-2026,Paid,Dubai
+ORD1230,Amy Roberts,Beauty,2222.47,04/06/2026,Pending,Fujairah
+ORD1181,Alicia Hernandez,Fashion,189.68,2026-05-05,,Dubai
+ORD1374,Manuel Owens,Groceries,1058.58,26/04/2026,Failed,Ras Al Khaimah
+ORD1381,Kelly Williams,Beauty,1731.79,23/02/2026,Failed,Fujairah
+ORD1061,Abigail Combs,Home & Kitchen,1724.99,22/04/2026,Paid,Dubai
+ORD1121,Matthew Pope,Sports,456.82,16/05/2026,Failed,Ras Al Khaimah
+ORD1137,Donald Rogers,Groceries,1392.33,02-11-2026,Pending,Dubai
+ORD1252,Michael Mann,Sports,1765.1,20/05/2026,Paid,Ajman
+ORD1047,Cheryl Brooks,Electronics,403.9,06-15-2026,,Ras Al Khaimah
+ORD1271,Paul Jones,Home & Kitchen,1774.9,04-12-2026,Failed,Abu Dhabi
+ORD1225,Kristin Glover,Sports,1077.16,14/06/2026,Paid,Dubai
+ORD1038,Kelly Pitts,Beauty,492.22,27/01/2026,Pending,Ajman
+ORD1104,Cameron Campbell,Beauty,696.88,19/05/2026,,Fujairah
+ORD1106,Monique Williams,Home & Kitchen,86.88,03-11-2026,Paid,Dubai
+ORD1347,Michelle Ball,Fashion,1373.03,01/06/2026,Paid,Fujairah
+ORD1240,William Hoffman,Sports,683.27,16/06/2026,Paid,Sharjah
+ORD1134,Mary Robles,Home & Kitchen,1851.74,02-24-2026,Failed,Sharjah
+ORD1289,Jessica Allison,Groceries,1328.1,06-17-2026,Paid,Sharjah
+ORD1097,Caroline Curry,Electronics,1574.34,06-03-2026,Paid,Abu Dhabi
+ORD1171,Gabriel Cook,Home & Kitchen,1234.31,10/03/2026,Paid,Sharjah
+ORD1164,Jerry Hodge,Home & Kitchen,321.14,2026-02-16,,Abu Dhabi
+ORD1088,Brian Lewis,Electronics,2020.28,2026-03-10,Pending,Ras Al Khaimah
+ORD1012,Jennifer Lowe,Groceries,1594.75,2026-06-19,Pending,Ajman
+ORD1295,Nicole Smith,Sports,810.34,02-22-2026,Paid,Abu Dhabi
+ORD1222,Christian Martin,Home & Kitchen,1201.09,02-25-2026,Paid,Ajman
+ORD1109,Christina Osborn,Fashion,1884.98,2026-05-09,Pending,Dubai
+ORD1173,Randall Anderson,Beauty,612.24,2026-01-25,Paid,Fujairah
+ORD1160,Jillian Johnson,Fashion,1147.97,2026-04-17,Pending,Ras Al Khaimah
+ORD1044,Scott Anderson,Beauty,1224.39,2026-06-20,Paid,Ajman
+ORD1379,Brandon Monroe,Groceries,675.62,17/05/2026,Failed,Sharjah
+ORD1380,Denise Smith,Fashion,577.67,25/06/2026,,Abu Dhabi
+ORD1142,Jamie Strickland,Home & Kitchen,1915.82,2026-02-20,Failed,Ajman
+ORD1015,Juan Wallace,Home & Kitchen,1014.89,02-24-2026,Paid,Abu Dhabi
+ORD1070,Alec Burke,Sports,2030.66,2026-02-09,Pending,Dubai
+ORD1345,Lee Jones,Home & Kitchen,221.43,06/06/2026,,Abu Dhabi
+ORD1265,Eric Charles,Fashion,159.31,27/04/2026,Pending,Dubai
+ORD1056,Dylan Weeks,Electronics,677.7,2026-05-12,Paid,Sharjah
+ORD1399,Kristie Freeman,Home & Kitchen,1692.51,03-31-2026,Pending,Ajman
+ORD1169,Brittany Henson,Beauty,2162.79,02/03/2026,Failed,Sharjah
+ORD1036,Mark Vaughn,Groceries,610.25,04-30-2026,Paid,Fujairah
+ORD1256,Kayla Arnold,Electronics,2083.42,01/03/2026,Paid,Abu Dhabi
+ORD1077,Amy Lane,Fashion,975.28,2026-05-27,,Ajman
+ORD1292,Terry Carter,Beauty,1134.31,2026-02-02,Paid,Ajman
+ORD1082,Jonathan Ray,Beauty,335.67,02-23-2026,,Abu Dhabi
+ORD1071,Angel Dyer,Beauty,2149.31,05/03/2026,Paid,Abu Dhabi
+ORD1172,Megan Thomas,Beauty,1388.76,09/06/2026,Paid,Fujairah
+ORD1197,Ashley Parker,Home & Kitchen,786.15,30/04/2026,,Abu Dhabi
+ORD1153,Kayla Whitney,Electronics,1244.61,19/03/2026,,Sharjah
+ORD1308,Mary Steele,Sports,893.7,2026-03-18,,Ajman
+ORD1389,Andrea Pruitt,Groceries,32.85,23/02/2026,,Ajman
+ORD1147,Debra Johnston,Sports,742.32,26/03/2026,,Ajman
+ORD1187,Jack Harris,Beauty,595.83,30/03/2026,,Dubai
+ORD1234,Shannon Singleton,Sports,2392.43,2026-05-19,Pending,Sharjah
+ORD1208,John Meadows,Groceries,261.04,26/06/2026,Pending,Sharjah
+ORD1364,David Sanchez,Fashion,132.35,04/04/2026,Failed,Ajman
+ORD1074,Jeanne Ware,Electronics,2453.25,2026-02-22,Paid,Abu Dhabi
+ORD1128,Jamie Proctor,Beauty,1396.84,06-06-2026,,Ajman
+ORD1309,Meagan Ware,Groceries,2452.43,2026-04-04,Paid,Fujairah
+ORD1014,Nicole Ramirez,Electronics,824.22,2026-03-27,Paid,Sharjah
+ORD1198,Troy Brown,Sports,243.53,30/04/2026,Paid,Abu Dhabi
+ORD1221,Rebecca Robertson,Home & Kitchen,149.95,2026-04-04,,Dubai
+ORD1338,Brandon Oconnor,Sports,2197.34,05-15-2026,Paid,Abu Dhabi
+ORD1055,Victoria Martin,Electronics,2496.17,05-10-2026,Paid,Ras Al Khaimah
+ORD1138,Debra Collins,Beauty,2184.34,09/02/2026,Pending,Sharjah
+ORD1119,Theresa Hernandez,Beauty,1274.78,18/04/2026,Paid,Ajman
+ORD1224,Megan Sanders,Electronics,768.04,2026-05-26,Pending,Ajman
+ORD1205,Adam Burgess,Home & Kitchen,-999,27/04/2026,Failed,Abu Dhabi
+ORD1022,Kelly Ramirez,Fashion,304.09,04-28-2026,Paid,Dubai
+ORD1125,Amy Perez DDS,Beauty,1245.88,2026-02-10,Paid,Sharjah
+ORD1024,Christian Wilson,Home & Kitchen,2430.28,2026-02-05,,Sharjah
+ORD1398,Tracy Johnson,Sports,658.02,16/03/2026,Paid,Ras Al Khaimah
+ORD1017,Keith Nolan,Home & Kitchen,366.28,30/01/2026,,Ras Al Khaimah
+ORD1051,Roger Smith,Home & Kitchen,630.61,2026-06-12,Pending,Fujairah
+ORD1034,Kara White,Electronics,1393.73,2026-03-30,,Fujairah
+ORD1339,Stephen Lam,Electronics,1092.89,2026-05-20,Failed,Abu Dhabi
+ORD1123,Megan Blankenship,Electronics,2132.25,05/02/2026,Pending,Abu Dhabi
+ORD1008,Ronald Conway,Fashion,2076.92,05-09-2026,Paid,Fujairah
+ORD1214,Troy Gomez,Beauty,490.73,2026-05-23,,Abu Dhabi
+ORD1307,Chad Wade,Sports,1578.08,24/05/2026,Paid,Dubai
+ORD1352,Kim Valdez,Electronics,1135.0,26/04/2026,Pending,Ras Al Khaimah
+ORD1096,Gary Barnett,Sports,1136.17,01/05/2026,Failed,Ajman
+ORD1141,Julie Nguyen PhD,Electronics,2031.63,2026-06-15,Paid,Ras Al Khaimah
+ORD1079,Elizabeth Nichols,Beauty,1847.85,2026-02-15,,Sharjah
+ORD1177,Danielle Williams,Sports,58.06,2026-03-31,Paid,Ajman
+ORD1235,Robert Lawson,Beauty,2186.55,05-02-2026,Paid,Sharjah
+ORD1362,Mark Suarez,Fashion,339.09,19/04/2026,Failed,Sharjah
+ORD1117,Juan Oliver,Sports,272.72,03-26-2026,Paid,Ras Al Khaimah
+ORD1194,Jennifer Sandoval,Fashion,1251.88,2026-05-08,Failed,Sharjah
+ORD1272,Keith Castro,Beauty,922.47,18/06/2026,Paid,Fujairah
+ORD1217,Sean Wall,Groceries,1474.23,18/06/2026,Paid,Ras Al Khaimah
+ORD1278,Tami Morales,Groceries,1615.86,02-10-2026,,Fujairah
+ORD1237,Elizabeth Walker,Electronics,1648.71,11/06/2026,Failed,Sharjah
+ORD1152,Ronald Taylor,Beauty,1182.37,14/04/2026,Failed,Ras Al Khaimah
+ORD1322,Ashley Watkins,Beauty,374.09,2026-05-27,Paid,Dubai
+ORD1319,Stefanie Williams,Beauty,433.28,2026-02-09,,Sharjah
+ORD1114,John Henry,Electronics,1525.97,2026-05-16,Paid,Dubai
+ORD1065,Lorraine Burgess,Fashion,2261.74,05-07-2026,Failed,Abu Dhabi
+ORD1356,Kelly Williams,Fashion,2417.38,2026-03-15,Paid,Sharjah
+ORD1201,Natalie Kim,Electronics,2014.5,2026-03-18,Paid,Fujairah
+ORD1365,Kevin Underwood,Groceries,389.37,01/04/2026,Failed,Sharjah
+ORD1091,Kenneth Johnson,Electronics,1725.3,13/02/2026,Paid,Abu Dhabi
+ORD1382,John Hinton III,Sports,698.17,01-25-2026,Pending,Ajman
+ORD1178,Jennifer Ortega,Home & Kitchen,1958.18,02-21-2026,Pending,Fujairah
+ORD1375,Todd Mcmahon,Sports,2302.89,04-14-2026,Paid,Fujairah
+ORD1276,Randy West,Fashion,1665.76,02-21-2026,,Fujairah
+ORD1368,Christopher Lee,Fashion,-999,03-12-2026,Paid,Ajman
+ORD1192,Cynthia Johnson,Sports,752.17,17/03/2026,Paid,Dubai
+ORD1193,Robert Stevens,Sports,1423.5,2026-05-14,Failed,Fujairah
+ORD1229,Christy Foster,Sports,1634.27,2026-02-22,Pending,Ajman
+ORD1195,Nancy Edwards,Fashion,563.13,05-11-2026,,Fujairah
+ORD1044,Scott Anderson,Beauty,1224.39,2026-06-20,Paid,Ajman
+ORD1215,Steven Lee,Electronics,1611.43,2026-05-19,Paid,Abu Dhabi
+ORD1069,Monica Underwood,Fashion,81.47,03/04/2026,,Fujairah
+ORD1092,Diana Morrison,Beauty,2014.19,2026-05-08,Failed,Abu Dhabi
+ORD1209,Tara Farrell,Home & Kitchen,1682.81,12/02/2026,Failed,Fujairah
+ORD1146,Aaron Ramsey,Beauty,-999,06-09-2026,Failed,Ajman
+ORD1016,Philip Wallace,Sports,1645.49,25/05/2026,Paid,Sharjah
+ORD1366,Heather Hicks,Sports,423.01,06/06/2026,Failed,Sharjah
+ORD1035,Amanda Eaton,Electronics,166.01,04/03/2026,Paid,Ras Al Khaimah
+ORD1030,Melanie Krause,Fashion,1198.7,05-09-2026,Failed,Ajman
+ORD1277,Tammy Neal,Electronics,992.06,25/03/2026,Failed,Ajman
+ORD1032,Margaret Stone,Sports,793.06,01/05/2026,Pending,Ras Al Khaimah
+ORD1176,Samuel Villegas,Beauty,843.35,2026-04-06,Failed,Ajman
+ORD1216,Diana Sexton,Groceries,2472.28,2026-03-02,Failed,Abu Dhabi
+ORD1023,Samantha Gonzales,Electronics,747.88,06-21-2026,,Sharjah
+ORD1037,Heidi Rodriguez,Beauty,2340.08,2026-03-12,Pending,Ajman
+ORD1296,Chad Robinson,Beauty,361.25,02-17-2026,Paid,Fujairah
+ORD1363,Elizabeth Sellers,Home & Kitchen,1892.31,28/01/2026,Failed,Dubai
+ORD1001,William Nichols,Home & Kitchen,1846.45,2026-02-25,Failed,Ajman
+ORD1130,Stephen Casey,Fashion,623.4,30/03/2026,Failed,Ras Al Khaimah
+ORD1202,Deanna Johnson,Home & Kitchen,1816.06,28/02/2026,Paid,Ajman
+ORD1011,Mr. Benjamin Rodriguez,Sports,539.58,06-23-2026,Paid,Ras Al Khaimah
+ORD1390,Raymond Mathis,Fashion,1204.07,30/03/2026,Paid,Fujairah
+ORD1236,Joseph Perez,Home & Kitchen,1509.02,04-25-2026,Paid,Abu Dhabi
+ORD1286,Jason Delgado,Beauty,1534.28,2026-04-22,Failed,Abu Dhabi
+ORD1029,Harry Moore,Home & Kitchen,2043.74,2026-03-12,Paid,Fujairah
+ORD1383,Reginald Miller,Groceries,2049.58,26/04/2026,Paid,Sharjah
+ORD1233,Alicia Romero,Groceries,259.48,03-31-2026,Paid,Ras Al Khaimah
+ORD1369,Dr. Terri Carter,Sports,1467.58,03-15-2026,,Dubai
+ORD1262,Kathleen Odom,Home & Kitchen,1245.41,20/05/2026,,Ras Al Khaimah
+ORD1067,Joel Mcpherson,Fashion,1711.53,03-07-2026,Pending,Ras Al Khaimah
+ORD1372,Joshua Sims,Groceries,1556.94,05-08-2026,Paid,Dubai
+ORD1028,Howard Beltran,Electronics,617.36,2026-03-17,,Ajman
+ORD1357,Michelle Cameron,Sports,1247.34,01-29-2026,Pending,Sharjah
+ORD1261,Wanda Mann,Sports,1513.95,2026-02-19,Paid,Fujairah
+ORD1046,Christine Valenzuela,Home & Kitchen,2394.15,05-17-2026,,Ajman
+ORD1250,Scott Miller,Fashion,2364.4,15/06/2026,Paid,Dubai
+ORD1205,Adam Burgess,Home & Kitchen,-999,27/04/2026,Failed,Abu Dhabi
+ORD1105,Katie Stewart,Beauty,1999.39,2026-06-01,Failed,Ras Al Khaimah
+ORD1059,Jeffrey Gardner,Electronics,2348.55,2026-05-11,,Ras Al Khaimah
+ORD1226,Desiree Rogers,Groceries,818.84,28/04/2026,Failed,Fujairah
+ORD1266,Martha Wright,Electronics,161.09,04-18-2026,Paid,Ras Al Khaimah
+ORD1167,Paul Floyd,Beauty,1282.0,26/03/2026,Paid,Ajman
+ORD1084,Wendy Gonzalez,Home & Kitchen,541.25,04-25-2026,Paid,Ajman
+ORD1076,Michael Miller,Beauty,877.3,03-26-2026,Failed,Dubai
+ORD1274,Anthony Myers,Fashion,254.37,10/05/2026,,Fujairah
+ORD1167,Paul Floyd,Beauty,1282.0,26/03/2026,Paid,Ajman
+ORD1103,Anne Cook,Home & Kitchen,1873.84,2026-06-08,Pending,Abu Dhabi
+ORD1258,Heather Wilson,Groceries,861.99,2026-03-02,Failed,Fujairah
+ORD1280,Tara Cook MD,Fashion,-999,2026-03-12,Paid,Sharjah
+ORD1394,Kevin Perry,Electronics,2406.09,2026-04-22,Paid,Ras Al Khaimah
+ORD1057,Megan Nolan,Sports,411.21,13/06/2026,Failed,Fujairah
+ORD1288,Jared Bird,Beauty,2368.88,22/05/2026,Pending,Ras Al Khaimah
+ORD1039,Tim Gilbert,Sports,1178.22,04-30-2026,,Dubai
+ORD1185,Lauren Smith,Groceries,1423.5,2026-06-06,Paid,Ras Al Khaimah
+ORD1270,Devin Hardin,Sports,2456.32,2026-03-17,Paid,Abu Dhabi
+ORD1244,Tasha Mack,Home & Kitchen,1809.56,04-12-2026,Paid,Dubai
+ORD1269,Ethan Sutton,Electronics,1199.56,22/03/2026,Paid,Sharjah
+ORD1041,Laura Tyler,Groceries,1349.99,09/06/2026,Pending,Abu Dhabi
+ORD1305,Stephanie Wallace,Beauty,-999,28/02/2026,Paid,Fujairah
+ORD1348,Sharon Barnett,Sports,1027.11,2026-02-12,Paid,Ajman
+ORD1126,Joseph Mitchell,Sports,864.04,24/04/2026,Failed,Dubai
+ORD1111,Patrick Harrison,Electronics,1957.46,2026-02-25,Paid,Dubai
+ORD1340,Rebecca Jones,Sports,774.23,2026-06-05,Paid,Ras Al Khaimah
+ORD1275,Garrett Cooper,Groceries,2411.74,03/05/2026,Paid,Ras Al Khaimah
+ORD1241,Katie Davis,Home & Kitchen,35.14,03-13-2026,Pending,Dubai
+ORD1281,David Mercado,Groceries,2370.22,2026-03-26,Paid,Dubai
+ORD1359,Richard Olson,Electronics,927.13,21/06/2026,Paid,Ras Al Khaimah
+ORD1212,Matthew Floyd,Fashion,1119.59,2026-01-25,,Sharjah
+ORD1191,Angela Moore,Fashion,284.5,05-06-2026,Paid,Fujairah
+ORD1310,James Kelly,Fashion,1944.95,2026-03-06,Paid,Abu Dhabi
+ORD1232,Tyler Harris,Electronics,1723.32,2026-04-24,Paid,Ajman
+ORD1078,Terri Rivas,Home & Kitchen,24.19,02-01-2026,,Fujairah
+ORD1244,Tasha Mack,Home & Kitchen,1809.56,04-12-2026,Paid,Dubai
+ORD1068,Patrick Allen,Groceries,1878.7,2026-04-02,Paid,Ajman
+ORD1112,Connie Crawford,Beauty,1560.91,02-12-2026,Paid,Ras Al Khaimah
+ORD1113,Warren Tran,Fashion,2370.44,23/06/2026,Paid,Ras Al Khaimah
+ORD1314,William Wilson,Beauty,2002.37,05-20-2026,Pending,Ajman
+ORD1188,Donald Gill,Fashion,2249.29,04-21-2026,Failed,Abu Dhabi
+ORD1151,Chris Mendoza,Home & Kitchen,1985.72,24/03/2026,Pending,Dubai
+ORD1327,Nicholas Ramirez,Fashion,979.73,18/04/2026,,Ajman
+ORD1392,Jennifer Bauer,Electronics,1851.94,2026-02-16,Pending,Abu Dhabi
+ORD1353,Barbara Cooper,Groceries,1056.97,03/04/2026,Failed,Fujairah
+ORD1159,Patricia Mayo,Sports,1040.88,24/04/2026,Failed,Dubai
+ORD1360,Jordan Fox,Fashion,1413.31,2026-04-19,Pending,Ras Al Khaimah
+ORD1257,Sherri Mitchell,Electronics,1100.48,04/03/2026,Paid,Fujairah
+ORD1351,Jane Cook,Groceries,1297.15,11/03/2026,Paid,Sharjah
+ORD1207,Miranda Anderson,Electronics,1032.57,29/04/2026,Pending,Dubai
+ORD1081,Allen Robinson,Beauty,787.03,05-20-2026,Paid,Ras Al Khaimah
+ORD1157,John Montgomery,Sports,470.09,11/04/2026,Paid,Ajman
+ORD1238,Tanner Brown,Groceries,304.92,01/02/2026,Failed,Ras Al Khaimah
+ORD1060,John Stein,Groceries,405.51,05-27-2026,Paid,Abu Dhabi
+ORD1341,Erik Mcdonald,Fashion,2239.42,2026-01-27,,Ras Al Khaimah
+ORD1031,Clinton Lang,Sports,2411.62,02-18-2026,Paid,Fujairah
+ORD1165,Maria Curtis,Beauty,-999,2026-05-29,Paid,Dubai
+ORD1354,Steven Espinoza,Beauty,795.53,04-18-2026,Pending,Ajman
+ORD1184,Amy Rose,Groceries,747.55,2026-05-13,Failed,Ajman
+ORD1334,Brian Herring,Home & Kitchen,1393.97,2026-03-17,Failed,Dubai
+ORD1003,Laurie Hamilton,Sports,1411.89,02-06-2026,Pending,Abu Dhabi
+ORD1005,Joel Marks,Fashion,863.82,2026-05-16,Paid,Ajman
+ORD1293,Tiffany Moreno,Beauty,2213.88,2026-03-18,Pending,Ras Al Khaimah
+ORD1370,Angela Wall,Sports,1500.34,04-13-2026,Failed,Abu Dhabi
+ORD1298,Ethan Wells,Sports,2090.71,04-28-2026,Failed,Ajman
+ORD1154,Taylor Duke,Groceries,-999,03-02-2026,Failed,Ras Al Khaimah
+ORD1168,William Frost,Home & Kitchen,1387.14,02-06-2026,,Abu Dhabi
+ORD1136,Andrea Harrington,Groceries,769.62,07/02/2026,Paid,Dubai
+ORD1385,Lindsey Camacho,Home & Kitchen,1208.12,13/04/2026,Failed,Fujairah
+ORD1228,Julia Turner,Electronics,1145.21,05-19-2026,Paid,Fujairah
+ORD1120,Timothy Alexander,Beauty,2402.75,03-13-2026,Paid,Ajman
+ORD1196,Ian Caldwell,Electronics,1708.52,04-12-2026,,Dubai
+ORD1133,Jeanne Carlson,Sports,802.56,2026-02-17,Paid,Abu Dhabi

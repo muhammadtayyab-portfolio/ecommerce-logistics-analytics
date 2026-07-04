@@ -1,0 +1,107 @@
+[
+  {
+    "courier_id": "CUR100",
+    "name": "Jill Graham",
+    "vehicle_type": "Bike",
+    "avg_rating": 4.7,
+    "active": false
+  },
+  {
+    "courier_id": "CUR101",
+    "name": "Julie Morris",
+    "vehicle_type": "Car",
+    "avg_rating": null,
+    "active": true
+  },
+  {
+    "courier_id": "CUR102",
+    "name": "Douglas Rivera",
+    "vehicle_type": "Van",
+    "avg_rating": 4.7,
+    "active": true
+  },
+  {
+    "courier_id": "CUR103",
+    "name": "Susan Barnett",
+    "vehicle_type": "Bike",
+    "avg_rating": 3.3,
+    "active": true
+  },
+  {
+    "courier_id": "CUR104",
+    "name": "James Parker",
+    "vehicle_type": "Van",
+    "avg_rating": 4.6,
+    "active": false
+  },
+  {
+    "courier_id": "CUR105",
+    "name": "Anna Abbott",
+    "vehicle_type": "Bike",
+    "avg_rating": 3.9,
+    "active": false
+  },
+  {
+    "courier_id": "CUR106",
+    "name": "Jeremy James",
+    "vehicle_type": "Van",
+    "avg_rating": 3.3,
+    "active": true
+  },
+  {
+    "courier_id": "CUR107",
+    "name": "Mason Hanna",
+    "vehicle_type": "Van",
+    "avg_rating": 3.8,
+    "active": true
+  },
+  {
+    "courier_id": "CUR108",
+    "name": "Kenneth Lynch",
+    "vehicle_type": "Bike",
+    "avg_rating": 3.1,
+    "active": true
+  },
+  {
+    "courier_id": "CUR109",
+    "name": "Brandon Curry",
+    "vehicle_type": "Car",
+    "avg_rating": 4.0,
+    "active": false
+  },
+  {
+    "courier_id": "CUR110",
+    "name": "Misty Garrett",
+    "vehicle_type": "Car",
+    "avg_rating": null,
+    "active": true
+  },
+  {
+    "courier_id": "CUR111",
+    "name": "Harold Young",
+    "vehicle_type": "Car",
+    "avg_rating": 3.4,
+    "active": false
+  },
+  {
+    "courier_id": "CUR112",
+    "name": "Carla Moore",
+    "vehicle_type": "Car",
+    "avg_rating": 4.0,
+    "active": false
+  },
+  {
+    "courier_id": "CUR113",
+    "name": "Joseph Moore",
+    "vehicle_type": "Bike",
+    "avg_rating": 3.2,
+    "active": true
+  },
+  {
+    "courier_id": "CUR114",
+    "name": "Paula Guerra",
+    "vehicle_type": "Van",
+    "avg_rating": 3.2,
+    "active": false
+  }
+]
