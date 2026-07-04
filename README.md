@@ -74,7 +74,7 @@ Data files are included directly in the repo under `data/raw/`.
 Want to practice? The `Business_Case_Study_Questions.md` file has all 34 questions — no answers, just the brief. Same format as a real analyst assignment.
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/ecommerce-logistics-analytics
+git clone https://github.com/muhammadtayyab-portfolio/ecommerce-logistics-analytics
 cd ecommerce-logistics-analytics
 pip install -r requirements.txt
 # Open Business_Case_Study_Questions.md and start solving!
