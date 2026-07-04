@@ -99,4 +99,4 @@ numpy>=1.24
 ## 👤 About
 
 Built by **Muhammad Tayyab** — Python Developer & Data Analyst based in UAE  
-🔗 [LinkedIn](https://linkedin.com/in/YOUR_PROFILE) | 🐙 [GitHub](https://github.com/YOUR_USERNAME)
+🔗 [LinkedIn]([https://linkedin.com/in/YOUR_PROFILE](https://www.linkedin.com/in/muhammad-tayyab-python-uae/)) | 🐙 [GitHub](https://github.com/muhammadtayyab-portfolio)
